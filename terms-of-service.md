@@ -124,3 +124,7 @@ Nothing in these Terms is intended to remove rights or protections that cannot l
 For questions regarding these Terms, please contact VoidwayStudios through its official website or GitHub repository.
 
 **Website:** https://github.com/PatchWorkss/voidwaystudios-site
+
+---
+permalink: /terms-of-service/
+---
