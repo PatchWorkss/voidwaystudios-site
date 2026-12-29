@@ -101,5 +101,9 @@ For questions or concerns about this Privacy Policy, please contact VoidwayStudi
 **Website:** https://github.com/PatchWorkss/voidwaystudios-site
 
 ---
+permalink: /privacy-policy/
+---
+
+---
 
 *This Privacy Policy describes our current software practices. It is not a guarantee that future products will have identical data practices; any material changes will be documented in an updated policy.*
